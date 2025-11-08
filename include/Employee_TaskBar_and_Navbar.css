@@ -1,0 +1,113 @@
+body{
+  font-family: 'Poppins', sans-serif; 
+}
+
+.sidebar {
+  background-color: #0e0e56;
+  min-height: 100vh;
+  transition: all 0.3s;
+}
+
+#toggleSidebar{
+  height: 15%;
+}
+
+.logo-img {
+  width: 5rem;      
+  height: auto;     
+  max-width: 100%; 
+}
+
+.sidebar.collapsed {
+  width: 80px !important;
+  border: none;
+}
+
+
+.sidebar.collapsed .nav-link span,
+.sidebar.collapsed .navbar-brand span {
+  opacity: 0;
+  visibility: hidden;
+  width: 0;
+  display: inline-block;
+}
+
+
+.sidebar .nav-link,
+.sidebar .navbar-brand {
+  white-space: nowrap;
+}
+
+
+.sidebar.collapsed .navbar {
+  border: none !important;
+}
+
+
+.slide .nav-link {
+  border-radius: 8px;
+  padding: 10px;
+  transition: all 0.3s ease;
+ 
+}
+
+.sidebar.collapsed .slide .nav-link {
+  padding: 6px !important;
+  justify-content: center;
+}
+
+.sidebar.collapsed .slide .nav-link span {
+  display: none !important;
+}
+
+.sidebar.collapsed .slide .nav-link i {
+  font-size: 1.1rem;
+  transform: none !important;
+}
+
+
+.profile-dropdown .dropdown-menu {
+  background-color: #fff;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 6px 0;
+  min-width: 140px;
+}
+
+.profile-dropdown .dropdown-item {
+  padding: 10px 20px;
+  font-size: 14px;
+  color: #333;
+}
+
+.profile-dropdown .dropdown-item:hover {
+  background-color: #f8f9fa;
+  color: #000;
+}
+
+.profile-dropdown #profileDropdown i {
+  transition: color 0.3s, transform 0.2s;
+}
+
+.profile-dropdown #profileDropdown:hover i {
+  color: #0d6efd;
+  transform: scale(1.1);
+}
+
+
+.card1{
+  background: #191970;
+background: linear-gradient(90deg,rgba(25, 25, 112, 1) 0%, rgb(132, 156, 174) 80%, rgba(139, 173, 247, 1) 100%);
+}
+
+.card2{
+  background: #191970;
+background: linear-gradient(90deg,rgb(72, 46, 103) 0%, rgb(42, 62, 99) 80%, rgb(60, 81, 125) 100%);
+}
+
+.card3{
+  background: #191970;
+background: linear-gradient(90deg,rgba(25, 25, 112, 1) 0%, rgb(132, 156, 174) 80%, rgba(139, 173, 247, 1) 100%);
+}
+
